@@ -13,10 +13,10 @@
     "storybook-bot"
   ],
   "homepage": "https://storybook.js.org",
-  "version": "10.2.8",
-  "downloads": 11668594,
-  "github_stars": 89238,
-  "updated": "2026-02-09T13:16:34.565Z",
+  "version": "11.0.2",
+  "downloads": 40529358,
+  "github_stars": 91895,
+  "updated": "2026-12-03T13:03:31.590Z",
   "typescript": true,
   "runes": false,
   "last_rune_check_version": "8.6.12"
